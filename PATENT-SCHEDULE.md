@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-042: Proof of Efficacy Mapping to NIST SP 800-207 Zero Trust Architecture, version 0.1.0
 Schedule version: 1, published 2026-10-12
